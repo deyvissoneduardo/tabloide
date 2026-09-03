@@ -342,15 +342,7 @@ Não aplicável — história exclusivamente de backend.
 
 ## 15. Contratos e integrações
 
-Método: `PATCH`
-
-Rota: `/api/sessoes/{id}`
-
-Request: campos alteráveis e versão conhecida do recurso.
-
-Sucesso: `200 OK`, com estado atualizado.
-
-Erros aplicáveis: 400/422, 401, 403, 404, 409 e 500.
+A capacidade é transversal e deve ser validada nos endpoints afetados de `/api/sessoes`. Não cria endpoint exclusivo quando puder ser aplicada como requisito de qualidade.
 
 Todos os contratos usam JSON UTF-8, datas ISO 8601 e identificadores opacos. Datas são persistidas em UTC e apresentadas em `America/Sao_Paulo`.
 

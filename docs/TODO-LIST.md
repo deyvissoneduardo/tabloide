@@ -6,63 +6,63 @@ Checklist para acompanhamento manual da implementação. A ordem abaixo replica 
 
 ## Back-end
 
-- [ ] BE 001 — [US-056 — Autenticar seus usuários](./docs/historias/back/001-US-056-back-autenticar-usuarios.md) — 8 SP — Pronta
-- [ ] BE 002 — [US-001 — Autenticar-se no sistema](./docs/historias/back/002-US-001-back-autenticar-se-no-sistema.md) — 8 SP — Pronta
-- [ ] BE 003 — [US-041 — Restringir usuários autorizados devem acessar a administração geral da plataforma](./docs/historias/back/003-US-041-back-restringir-usuarios-autorizados-devem-acessar-administracao-geral-plat.md) — 3 SP — Pronta
-- [ ] BE 004 — [US-048 — Proteger contas de supermercados contra acesso indevido](./docs/historias/back/004-US-048-back-proteger-contas-supermercados-contra-acesso-indevido.md) — 8 SP — Pronta
-- [ ] BE 005 — [US-174 — Restringir usuários autorizados devem acessar a administração do supermercado](./docs/historias/back/005-US-174-back-restringir-usuarios-autorizados-devem-acessar-administracao-supermerca.md) — 3 SP — Pronta
-- [ ] BE 006 — [US-002 — Cadastrar um supermercado manualmente](./docs/historias/back/006-US-002-back-cadastrar-supermercado-manualmente.md) — 5 SP — Pronta
-- [ ] BE 007 — [US-003 — Editar os dados de um supermercado](./docs/historias/back/007-US-003-back-editar-dados-supermercado.md) — 3 SP — Pronta
-- [ ] BE 008 — [US-004 — Ativar um supermercado](./docs/historias/back/008-US-004-back-ativar-supermercado.md) — 3 SP — Pronta
-- [ ] BE 009 — [US-005 — Desativar um supermercado](./docs/historias/back/009-US-005-back-desativar-supermercado.md) — 3 SP — Pronta
-- [ ] BE 010 — [US-006 — Bloquear o acesso de um supermercado à plataforma](./docs/historias/back/010-US-006-back-bloquear-acesso-supermercado-plataforma.md) — 5 SP — Pronta
-- [ ] BE 011 — [US-007 — Reativar o acesso de um supermercado](./docs/historias/back/011-US-007-back-reativar-acesso-supermercado.md) — 5 SP — Pronta
-- [ ] BE 012 — [US-008 — Associar um plano comercial a um supermercado](./docs/historias/back/012-US-008-back-associar-plano-comercial-supermercado.md) — 8 SP — Precisa refinamento
-- [ ] BE 013 — [US-009 — Alterar o plano de um supermercado](./docs/historias/back/013-US-009-back-alterar-plano-supermercado.md) — 8 SP — Precisa refinamento
-- [ ] BE 014 — [US-012 — Identificar qual usuário realizou determinada alteração administrativa](./docs/historias/back/014-US-012-back-identificar-qual-usuario-realizou-determinada-alteracao-administrativa.md) — 3 SP — Pronta
-- [ ] BE 015 — [US-014 — Definir funcionalidades disponíveis por plano](./docs/historias/back/015-US-014-back-definir-funcionalidades-disponiveis-plano.md) — 8 SP — Precisa refinamento
-- [ ] BE 016 — [US-015 — Definir limites de utilização por plano](./docs/historias/back/016-US-015-back-definir-limites-utilizacao-plano.md) — 8 SP — Precisa refinamento
-- [ ] BE 017 — [US-016 — Disponibilizar funcionalidades para determinados supermercados](./docs/historias/back/017-US-016-back-disponibilizar-funcionalidades-determinados-supermercados.md) — 3 SP — Precisa refinamento
-- [ ] BE 018 — [US-043 — Alterações de planos, contas e permissões devem registrar responsável e data](./docs/historias/back/018-US-043-back-alteracoes-planos-contas-permissoes-devem-registrar-responsavel-data.md) — 8 SP — Pronta
-- [ ] BE 019 — [US-044 — O painel administrativo deve continuar utilizável com grande quantidade de supermercados cadastrados](./docs/historias/back/019-US-044-back-painel-administrativo-deve-continuar-utilizavel-com-grande-quantidade.md) — 8 SP — Pronta
-- [ ] BE 020 — [US-045 — Dados privados de supermercados não devem ser expostos publicamente](./docs/historias/back/020-US-045-back-dados-privados-supermercados-nao-devem-ser-expostos-publicamente.md) — 5 SP — Pronta
-- [ ] BE 021 — [US-049 — Informações de diferentes supermercados devem permanecer logicamente separadas](./docs/historias/back/021-US-049-back-informacoes-diferentes-supermercados-devem-permanecer-logicamente-sepa.md) — 8 SP — Pronta
-- [ ] BE 022 — [US-050 — Permitir crescimento do número de supermercados sem alterar o modelo de administração](./docs/historias/back/022-US-050-back-permitir-crescimento-numero-supermercados-sem-alterar-modelo-administr.md) — 3 SP — Pronta
-- [ ] BE 023 — [US-053 — Permitir suporte operacional sem comprometer a privacidade dos clientes dos supermercados](./docs/historias/back/023-US-053-back-permitir-suporte-operacional-sem-comprometer-privacidade-clientes-supe.md) — 8 SP — Pronta
-- [ ] BE 024 — [US-058 — Alterar suas credenciais de acesso](./docs/historias/back/024-US-058-back-alterar-credenciais-acesso.md) — 3 SP — Pronta
-- [ ] BE 025 — [US-059 — Cadastrar mais de um usuário administrativo](./docs/historias/back/025-US-059-back-cadastrar-mais-usuario-administrativo.md) — 5 SP — Pronta
-- [ ] BE 026 — [US-060 — Definir permissões diferentes para seus usuários](./docs/historias/back/026-US-060-back-definir-permissoes-diferentes-usuarios.md) — 8 SP — Pronta
-- [ ] BE 027 — [US-061 — Ativar ou desativar seus usuários](./docs/historias/back/027-US-061-back-ativar-ou-desativar-usuarios.md) — 3 SP — Pronta
-- [ ] BE 028 — [US-168 — A página pública deve estar disponível durante o funcionamento do supermercado](./docs/historias/back/028-US-168-back-pagina-publica-deve-estar-disponivel-durante-funcionamento-supermercad.md) — 5 SP — Pronta
-- [ ] BE 029 — [US-175 — Um supermercado não deve acessar os dados privados de outro](./docs/historias/back/029-US-175-back-supermercado-nao-deve-acessar-dados-privados-outro.md) — 3 SP — Pronta
-- [ ] BE 030 — [US-176 — Usuários devem respeitar suas permissões](./docs/historias/back/030-US-176-back-usuarios-devem-respeitar-permissoes.md) — 8 SP — Pronta
-- [ ] BE 031 — [US-208 — Criar planos comerciais](./docs/historias/back/031-US-208-back-criar-planos-comerciais.md) — 8 SP — Precisa refinamento
-- [ ] BE 032 — [US-209 — Editar planos para associações futuras](./docs/historias/back/032-US-209-back-editar-planos-associacoes-futuras.md) — 8 SP — Precisa refinamento
-- [ ] BE 033 — [US-210 — Excluir logicamente um plano](./docs/historias/back/033-US-210-back-excluir-logicamente-plano.md) — 8 SP — Precisa refinamento
-- [ ] BE 034 — [US-211 — Renovar a assinatura de um supermercado](./docs/historias/back/034-US-211-back-renovar-assinatura-supermercado.md) — 8 SP — Precisa refinamento
-- [ ] BE 035 — [US-212 — Processar o vencimento das assinaturas](./docs/historias/back/035-US-212-back-processar-vencimento-assinaturas.md) — 8 SP — Precisa refinamento
-- [ ] BE 036 — [US-218 — Controlar a cota de imagens do supermercado](./docs/historias/back/036-US-218-back-controlar-cota-imagens-supermercado.md) — 8 SP — Pronta
-- [ ] BE 037 — [US-068 — Cadastrar uma ou mais lojas](./docs/historias/back/037-US-068-back-cadastrar-ou-mais-lojas.md) — 5 SP — Precisa refinamento
-- [ ] BE 038 — [US-057 — Alterar seus dados cadastrais](./docs/historias/back/038-US-057-back-alterar-dados-cadastrais.md) — 3 SP — Pronta
-- [ ] BE 039 — [US-062 — Cadastrar seu nome comercial](./docs/historias/back/039-US-062-back-cadastrar-nome-comercial.md) — 5 SP — Pronta
-- [ ] BE 040 — [US-063 — Cadastrar sua razão social quando necessária](./docs/historias/back/040-US-063-back-cadastrar-razao-social-quando-necessaria.md) — 5 SP — Pronta
-- [ ] BE 041 — [US-064 — Cadastrar sua logomarca](./docs/historias/back/041-US-064-back-cadastrar-logomarca.md) — 5 SP — Pronta
-- [ ] BE 042 — [US-065 — Cadastrar seus dados de contato](./docs/historias/back/042-US-065-back-cadastrar-dados-contato.md) — 5 SP — Pronta
-- [ ] BE 043 — [US-066 — Cadastrar seu endereço](./docs/historias/back/043-US-066-back-cadastrar-endereco.md) — 5 SP — Pronta
-- [ ] BE 044 — [US-069 — Identificar cada loja individualmente](./docs/historias/back/044-US-069-back-identificar-cada-loja-individualmente.md) — 3 SP — Precisa refinamento
-- [ ] BE 045 — [US-070 — Cadastrar o endereço de cada loja](./docs/historias/back/045-US-070-back-cadastrar-endereco-cada-loja.md) — 5 SP — Precisa refinamento
-- [ ] BE 046 — [US-071 — Ativar ou desativar uma loja](./docs/historias/back/046-US-071-back-ativar-ou-desativar-loja.md) — 3 SP — Precisa refinamento
-- [ ] BE 047 — [US-072 — Administrar ofertas separadamente por loja](./docs/historias/back/047-US-072-back-administrar-ofertas-separadamente-loja.md) — 8 SP — Precisa refinamento
-- [ ] BE 048 — [US-073 — Compartilhar uma mesma campanha entre várias lojas](./docs/historias/back/048-US-073-back-compartilhar-mesma-campanha-entre-varias-lojas.md) — 8 SP — Precisa refinamento
-- [ ] BE 049 — [US-103 — Gerar QR Codes diferentes por loja](./docs/historias/back/049-US-103-back-gerar-qr-codes-diferentes-loja.md) — 8 SP — Precisa refinamento
-- [ ] BE 050 — [US-117 — Administrar várias lojas em uma conta](./docs/historias/back/050-US-117-back-administrar-varias-lojas-em-conta.md) — 5 SP — Precisa refinamento
-- [ ] BE 051 — [US-189 — Conseguir crescer em quantidade de lojas sem alterar o fluxo básico de operação](./docs/historias/back/051-US-189-back-conseguir-crescer-em-quantidade-lojas-sem-alterar-fluxo-basico-operaca.md) — 8 SP — Precisa refinamento
-- [ ] BE 052 — [US-074 — Cadastrar categorias](./docs/historias/back/052-US-074-back-cadastrar-categorias.md) — 5 SP — Pronta
-- [ ] BE 053 — [US-075 — Editar categorias](./docs/historias/back/053-US-075-back-editar-categorias.md) — 3 SP — Pronta
-- [ ] BE 054 — [US-076 — Desativar categorias](./docs/historias/back/054-US-076-back-desativar-categorias.md) — 3 SP — Pronta
-- [ ] BE 055 — [US-077 — Associar produtos a categorias](./docs/historias/back/055-US-077-back-associar-produtos-categorias.md) — 5 SP — Pronta
-- [ ] BE 056 — [US-101 — Organizar ofertas por categoria](./docs/historias/back/056-US-101-back-organizar-ofertas-categoria.md) — 3 SP — Pronta
-- [ ] BE 057 — [US-078 — Cadastrar produtos](./docs/historias/back/057-US-078-back-cadastrar-produtos.md) — 5 SP — Pronta
+- [X] BE 001 — [US-056 — Autenticar seus usuários](./docs/historias/back/001-US-056-back-autenticar-usuarios.md) — 8 SP — Pronta
+- [X] BE 002 — [US-001 — Autenticar-se no sistema](./docs/historias/back/002-US-001-back-autenticar-se-no-sistema.md) — 8 SP — Pronta
+- [X] BE 003 — [US-041 — Restringir usuários autorizados devem acessar a administração geral da plataforma](./docs/historias/back/003-US-041-back-restringir-usuarios-autorizados-devem-acessar-administracao-geral-plat.md) — 3 SP — Pronta
+- [X] BE 004 — [US-048 — Proteger contas de supermercados contra acesso indevido](./docs/historias/back/004-US-048-back-proteger-contas-supermercados-contra-acesso-indevido.md) — 8 SP — Pronta
+- [X] BE 005 — [US-174 — Restringir usuários autorizados devem acessar a administração do supermercado](./docs/historias/back/005-US-174-back-restringir-usuarios-autorizados-devem-acessar-administracao-supermerca.md) — 3 SP — Pronta
+- [X] BE 006 — [US-002 — Cadastrar um supermercado manualmente](./docs/historias/back/006-US-002-back-cadastrar-supermercado-manualmente.md) — 5 SP — Pronta
+- [X] BE 007 — [US-003 — Editar os dados de um supermercado](./docs/historias/back/007-US-003-back-editar-dados-supermercado.md) — 3 SP — Pronta
+- [X] BE 008 — [US-004 — Ativar um supermercado](./docs/historias/back/008-US-004-back-ativar-supermercado.md) — 3 SP — Pronta
+- [X] BE 009 — [US-005 — Desativar um supermercado](./docs/historias/back/009-US-005-back-desativar-supermercado.md) — 3 SP — Pronta
+- [X] BE 010 — [US-006 — Bloquear o acesso de um supermercado à plataforma](./docs/historias/back/010-US-006-back-bloquear-acesso-supermercado-plataforma.md) — 5 SP — Pronta
+- [X] BE 011 — [US-007 — Reativar o acesso de um supermercado](./docs/historias/back/011-US-007-back-reativar-acesso-supermercado.md) — 5 SP — Pronta
+- [X] BE 012 — [US-008 — Associar um plano comercial a um supermercado](./docs/historias/back/012-US-008-back-associar-plano-comercial-supermercado.md) — 8 SP — Precisa refinamento
+- [X] BE 013 — [US-009 — Alterar o plano de um supermercado](./docs/historias/back/013-US-009-back-alterar-plano-supermercado.md) — 8 SP — Precisa refinamento
+- [X] BE 014 — [US-012 — Identificar qual usuário realizou determinada alteração administrativa](./docs/historias/back/014-US-012-back-identificar-qual-usuario-realizou-determinada-alteracao-administrativa.md) — 3 SP — Pronta
+- [X] BE 015 — [US-014 — Definir funcionalidades disponíveis por plano](./docs/historias/back/015-US-014-back-definir-funcionalidades-disponiveis-plano.md) — 8 SP — Precisa refinamento
+- [X] BE 016 — [US-015 — Definir limites de utilização por plano](./docs/historias/back/016-US-015-back-definir-limites-utilizacao-plano.md) — 8 SP — Precisa refinamento
+- [X] BE 017 — [US-016 — Disponibilizar funcionalidades para determinados supermercados](./docs/historias/back/017-US-016-back-disponibilizar-funcionalidades-determinados-supermercados.md) — 3 SP — Precisa refinamento
+- [X] BE 018 — [US-043 — Alterações de planos, contas e permissões devem registrar responsável e data](./docs/historias/back/018-US-043-back-alteracoes-planos-contas-permissoes-devem-registrar-responsavel-data.md) — 8 SP — Pronta
+- [X] BE 019 — [US-044 — O painel administrativo deve continuar utilizável com grande quantidade de supermercados cadastrados](./docs/historias/back/019-US-044-back-painel-administrativo-deve-continuar-utilizavel-com-grande-quantidade.md) — 8 SP — Pronta
+- [X] BE 020 — [US-045 — Dados privados de supermercados não devem ser expostos publicamente](./docs/historias/back/020-US-045-back-dados-privados-supermercados-nao-devem-ser-expostos-publicamente.md) — 5 SP — Pronta
+- [X] BE 021 — [US-049 — Informações de diferentes supermercados devem permanecer logicamente separadas](./docs/historias/back/021-US-049-back-informacoes-diferentes-supermercados-devem-permanecer-logicamente-sepa.md) — 8 SP — Pronta
+- [X] BE 022 — [US-050 — Permitir crescimento do número de supermercados sem alterar o modelo de administração](./docs/historias/back/022-US-050-back-permitir-crescimento-numero-supermercados-sem-alterar-modelo-administr.md) — 3 SP — Pronta
+- [X] BE 023 — [US-053 — Permitir suporte operacional sem comprometer a privacidade dos clientes dos supermercados](./docs/historias/back/023-US-053-back-permitir-suporte-operacional-sem-comprometer-privacidade-clientes-supe.md) — 8 SP — Pronta
+- [X] BE 024 — [US-058 — Alterar suas credenciais de acesso](./docs/historias/back/024-US-058-back-alterar-credenciais-acesso.md) — 3 SP — Pronta
+- [X] BE 025 — [US-059 — Cadastrar mais de um usuário administrativo](./docs/historias/back/025-US-059-back-cadastrar-mais-usuario-administrativo.md) — 5 SP — Pronta
+- [X] BE 026 — [US-060 — Definir permissões diferentes para seus usuários](./docs/historias/back/026-US-060-back-definir-permissoes-diferentes-usuarios.md) — 8 SP — Pronta
+- [X] BE 027 — [US-061 — Ativar ou desativar seus usuários](./docs/historias/back/027-US-061-back-ativar-ou-desativar-usuarios.md) — 3 SP — Pronta
+- [X] BE 028 — [US-168 — A página pública deve estar disponível durante o funcionamento do supermercado](./docs/historias/back/028-US-168-back-pagina-publica-deve-estar-disponivel-durante-funcionamento-supermercad.md) — 5 SP — Pronta
+- [X] BE 029 — [US-175 — Um supermercado não deve acessar os dados privados de outro](./docs/historias/back/029-US-175-back-supermercado-nao-deve-acessar-dados-privados-outro.md) — 3 SP — Pronta
+- [X] BE 030 — [US-176 — Usuários devem respeitar suas permissões](./docs/historias/back/030-US-176-back-usuarios-devem-respeitar-permissoes.md) — 8 SP — Pronta
+- [X] BE 031 — [US-208 — Criar planos comerciais](./docs/historias/back/031-US-208-back-criar-planos-comerciais.md) — 8 SP — Precisa refinamento
+- [X] BE 032 — [US-209 — Editar planos para associações futuras](./docs/historias/back/032-US-209-back-editar-planos-associacoes-futuras.md) — 8 SP — Precisa refinamento
+- [X] BE 033 — [US-210 — Excluir logicamente um plano](./docs/historias/back/033-US-210-back-excluir-logicamente-plano.md) — 8 SP — Precisa refinamento
+- [X] BE 034 — [US-211 — Renovar a assinatura de um supermercado](./docs/historias/back/034-US-211-back-renovar-assinatura-supermercado.md) — 8 SP — Precisa refinamento
+- [X] BE 035 — [US-212 — Processar o vencimento das assinaturas](./docs/historias/back/035-US-212-back-processar-vencimento-assinaturas.md) — 8 SP — Precisa refinamento
+- [X] BE 036 — [US-218 — Controlar a cota de imagens do supermercado](./docs/historias/back/036-US-218-back-controlar-cota-imagens-supermercado.md) — 8 SP — Pronta
+- [X] BE 037 — [US-068 — Cadastrar uma ou mais lojas](./docs/historias/back/037-US-068-back-cadastrar-ou-mais-lojas.md) — 5 SP — Precisa refinamento
+- [X] BE 038 — [US-057 — Alterar seus dados cadastrais](./docs/historias/back/038-US-057-back-alterar-dados-cadastrais.md) — 3 SP — Pronta
+- [X] BE 039 — [US-062 — Cadastrar seu nome comercial](./docs/historias/back/039-US-062-back-cadastrar-nome-comercial.md) — 5 SP — Pronta
+- [X] BE 040 — [US-063 — Cadastrar sua razão social quando necessária](./docs/historias/back/040-US-063-back-cadastrar-razao-social-quando-necessaria.md) — 5 SP — Pronta
+- [X] BE 041 — [US-064 — Cadastrar sua logomarca](./docs/historias/back/041-US-064-back-cadastrar-logomarca.md) — 5 SP — Pronta
+- [X] BE 042 — [US-065 — Cadastrar seus dados de contato](./docs/historias/back/042-US-065-back-cadastrar-dados-contato.md) — 5 SP — Pronta
+- [X] BE 043 — [US-066 — Cadastrar seu endereço](./docs/historias/back/043-US-066-back-cadastrar-endereco.md) — 5 SP — Pronta
+- [X] BE 044 — [US-069 — Identificar cada loja individualmente](./docs/historias/back/044-US-069-back-identificar-cada-loja-individualmente.md) — 3 SP — Precisa refinamento
+- [X] BE 045 — [US-070 — Cadastrar o endereço de cada loja](./docs/historias/back/045-US-070-back-cadastrar-endereco-cada-loja.md) — 5 SP — Precisa refinamento
+- [X] BE 046 — [US-071 — Ativar ou desativar uma loja](./docs/historias/back/046-US-071-back-ativar-ou-desativar-loja.md) — 3 SP — Precisa refinamento
+- [X] BE 047 — [US-072 — Administrar ofertas separadamente por loja](./docs/historias/back/047-US-072-back-administrar-ofertas-separadamente-loja.md) — 8 SP — Precisa refinamento
+- [X] BE 048 — [US-073 — Compartilhar uma mesma campanha entre várias lojas](./docs/historias/back/lei048-US-073-back-compartilhar-mesma-campanha-entre-varias-lojas.md) — 8 SP — Precisa refinamento
+- [X] BE 049 — [US-103 — Gerar QR Codes diferentes por loja](./docs/historias/back/049-US-103-back-gerar-qr-codes-diferentes-loja.md) — 8 SP — Precisa refinamento
+- [X] BE 050 — [US-117 — Administrar várias lojas em uma conta](./docs/historias/back/050-US-117-back-administrar-varias-lojas-em-conta.md) — 5 SP — Precisa refinamento
+- [X] BE 051 — [US-189 — Conseguir crescer em quantidade de lojas sem alterar o fluxo básico de operação](./docs/historias/back/051-US-189-back-conseguir-crescer-em-quantidade-lojas-sem-alterar-fluxo-basico-operaca.md) — 8 SP — Precisa refinamento
+- [X] BE 052 — [US-074 — Cadastrar categorias](./docs/historias/back/052-US-074-back-cadastrar-categorias.md) — 5 SP — Pronta
+- [X] BE 053 — [US-075 — Editar categorias](./docs/historias/back/053-US-075-back-editar-categorias.md) — 3 SP — Pronta
+- [X] BE 054 — [US-076 — Desativar categorias](./docs/historias/back/054-US-076-back-desativar-categorias.md) — 3 SP — Pronta
+- [X] BE 055 — [US-077 — Associar produtos a categorias](./docs/historias/back/055-US-077-back-associar-produtos-categorias.md) — 5 SP — Pronta
+- [X] BE 056 — [US-101 — Organizar ofertas por categoria](./docs/historias/back/056-US-101-back-organizar-ofertas-categoria.md) — 3 SP — Pronta
+- [X] BE 057 — [US-078 — Cadastrar produtos](./docs/historias/back/057-US-078-back-cadastrar-produtos.md) — 5 SP — Pronta
 - [ ] BE 058 — [US-098 — Associar uma oferta a uma ou mais lojas](./docs/historias/back/058-US-098-back-associar-oferta-ou-mais-lojas.md) — 5 SP — Precisa refinamento
 - [ ] BE 059 — [US-081 — Associar o produto a uma categoria](./docs/historias/back/059-US-081-back-associar-produto-categoria.md) — 5 SP — Pronta
 - [ ] BE 060 — [US-079 — Informar o nome do produto](./docs/historias/back/060-US-079-back-informar-nome-produto.md) — 3 SP — Pronta
